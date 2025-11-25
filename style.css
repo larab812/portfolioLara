@@ -1,0 +1,292 @@
+/* styles.css */
+
+/* ====== Variáveis de tema ====== */
+:root {
+    --bg-color: #f8f8f8;
+    --text-color: #000000;
+    --header-color: #FFC0CB;
+    --accent-color: #4eafa6;
+    --card-bg: white;
+    --sm:#4eafa6;
+    --t:#FFC0CB;
+  }
+  
+  body.dark-mode {
+    --bg-color: #1a1a1a;
+    --text-color: #f5f5f5;
+    --header-color: #2b2b2b;
+    --accent-color: #81D8D0;
+    --card-bg: #ffffff;
+    --sm:#ffffff;
+    --t:#ffffff;
+  }
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--header-color);
+    background-color: var( --bg-color);
+}
+
+header {
+    background-color: var(--header-color); /* Rosa */
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.habi{color: var(--t);
+  font-size: clamp(28px, 6vw, 60px);}
+.pro{color: var(--t);
+  font-size: clamp(28px, 6vw, 60px);
+margin-left: 30%;}
+.cont{color: var(--t);
+  font-size: clamp(28px, 6vw, 60px);}
+nav ul li {
+    margin: 0 1rem;
+}
+
+nav ul li a {
+    color: var(--accent-color); /* Tiffany Blue */
+    text-decoration: none;
+    font-weight: bold;
+}
+.SM {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Cria duas colunas, uma para o texto e outra para a imagem */
+    gap: 20px; /* Espaçamento entre as colunas */
+    padding: clamp(32px, 6vw, 64px);
+    justify-items: center;
+    align-items: center; /* Garante que o conteúdo esteja alinhado ao centro verticalmente */
+    text-align: left; /* Ajusta o texto para a esquerda */
+  }
+  
+  .container {
+    max-width: 500px; /* Limita o tamanho do conteúdo de texto */
+  }
+  
+  .Mim {
+    font-size: clamp(28px, 6vw, 60px);
+    color: var(--curr);
+    margin-bottom: 10px;
+  }
+  
+  .texto {
+    max-width: 60ch;
+    font-size: clamp(14px, 1.6vw, 16px);
+    line-height: 1.6;
+  }
+  
+  .foto {
+    border-radius: 50%;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    margin-top: 10px;
+  }
+.hero {
+    background:  linear-gradient(to right, var(--accent-color),var(--accent-color), var(--header-color), var(--header-color),  var( --bg-color));
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--card-bg);
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    background-color: var(--accent-color); /* Rosa */
+    color:  var(--card-bg);
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+section {
+    padding: 4rem 2rem;
+    margin-top: 60px; /* Para compensar o header fixo */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--header-color);/* Rosa */
+}
+
+.skills-grid, .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.skill, .project {
+    background-color: var(--card-bg);
+    padding: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.skill h3, .project h3 {
+    color: var(--accent-color); /* Tiffany Blue */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+input, textarea {
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+footer {
+    background-color:  var(--header-color); /* Rosa */
+    color:  var(--card-bg);
+    text-align: center;
+    padding: 1rem;
+}
+.SM {
+    display: flex;
+    justify-content: center; /* Alinha horizontalmente no centro */
+    align-items: center; /* Alinha verticalmente no centro */
+    height: 100vh; /* Garante que a seção ocupe toda a altura da janela */
+    text-align: center; /* Centraliza o texto */
+    padding: 0 20px; /* Adiciona um padding lateral */
+  }
+  
+  .container {
+    max-width: 800px; /* Limita o tamanho do conteúdo para não ficar esticado */
+    padding: 20px;
+  }
+  
+  .container p{color: var(--sm);}
+  .titulo {
+    font-size: clamp(28px, 6vw, 60px);
+    color: var(--t);
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .texto { color: var(--sm);
+    max-width: 60ch;
+    font-size: clamp(14px, 1.6vw, 16px);
+    line-height: 1.6;
+  }
+  
+  .foto {
+    border-radius: 50%;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    margin-top: 10px;
+  }
+
+  #theme-toggle{background: var(--header-color);
+    border-radius: 5px ;
+   margin-top: -18px;
+
+    padding: 10px 30px;
+    border: 2px solid var(--sm);
+    color: var(--sm);
+  }
+
+  /* Para telas pequenas (até 768px, como tablets ou celulares em modo retrato) */
+@media (max-width: 768px) {
+  nav ul {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .hero-content h1 {
+      font-size: 2rem; /* Ajusta o tamanho da fonte */
+  }
+
+  .hero-content p {
+      font-size: 1rem;
+  }
+
+  .SM {
+      grid-template-columns: 1fr; /* Muda para uma coluna */
+      padding: 32px 20px; /* Ajusta o espaçamento */
+  }
+
+  .container {
+      max-width: 100%; /* Remove a largura fixa */
+      padding: 10px;
+  }
+
+  .foto {
+      max-width: 200px; /* Ajusta a imagem em telas menores */
+  }
+
+  .skills-grid, .projects-grid {
+      grid-template-columns: 1fr; /* Uma coluna para as habilidades e projetos */
+  }
+
+  .titulo {
+      font-size: 2rem; /* Ajusta o tamanho do título */
+  }
+
+  .btn {
+      padding: 0.8rem 1.5rem; /* Ajuste do botão */
+  }
+}
+
+/* Para telas menores (mobile, até 480px) */
+@media (max-width: 480px) {
+  .hero-content h1 {
+      font-size: 1.5rem;
+  }
+
+  .hero-content p {
+      font-size: 1rem;
+  }
+
+  .SM {
+      padding: 16px 10px; /* Ajusta o espaçamento */
+  }
+
+  .foto {
+      max-width: 150px; /* Reduz o tamanho da imagem */
+  }
+
+  .skills-grid, .projects-grid {
+      grid-template-columns: 1fr; /* Uma coluna em telas menores */
+  }
+
+  .habi, .pro, .cont {
+      font-size: 1.2rem; /* Ajusta o texto */
+  }
+}
